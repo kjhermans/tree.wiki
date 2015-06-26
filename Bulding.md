@@ -5,8 +5,8 @@ There are several things that you can build from this repository. First and fore
 `$ make clean all` or just
 `$ make`
 
-This works only if you should build the library on a Linux system, and provided you have 'make' installed and a C compiler. Any other platforms have no official support for now. It might work. It might not.
-If you want to build the executables that come with the library, use:
+This works only if you should build the library on a Linux system, and provided you have 'make' installed and a C compiler. Oh, and 'perl'. Any other platforms have no official support for now. It might work.
+It might not. If you want to build the executables that come with the library, use:
 
 `$ make cmdline`
 
