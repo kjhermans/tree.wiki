@@ -4,7 +4,8 @@ There are several things that you can build from this repository. First and fore
 
 `$ git clone http://github.com/kjhermans/tree/`
 
-`$ make clean all` or just
+`$ cd tree`
+
 `$ make`
 
 This works only if you should build the library on a Linux system, and provided you have 'make' installed and a C compiler. Oh, and 'perl'. Any other platforms have no official support for now. It might work.
