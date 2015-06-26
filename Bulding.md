@@ -10,7 +10,7 @@ If you want to build the executables that come with the library, use:
 
 `$ make cmdline`
 
-If you want documentation, you type:
+If you want documentation (provided you have 'doxygen' installed), you type:
 
 `$ make doc`
 
