@@ -2,6 +2,8 @@ How to build the library
 
 There are several things that you can build from this repository. First and foremost, it's the library itself.
 
+`$ git clone http://github.com/kjhermans/tree/`
+
 `$ make clean all` or just
 `$ make`
 
