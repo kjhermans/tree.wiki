@@ -21,7 +21,7 @@ And if you want to test it, you type:
 
 `$ make test`
 
-Bear in mind that the last test, named 'hell', is dependent on the installation of 'perl' on your system!
+Bear in mind that the last test, named 'hell', is also dependent on the installation of 'perl' on your system!
 But I usually do simply everything in a single stroke - it really doesn't take that long:
 
 `$ make clean archive all cmdline doc test`
