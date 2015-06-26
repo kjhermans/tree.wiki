@@ -28,7 +28,7 @@ Is the simplest form. Mind you that no return values have been checked so far (f
         char buf[ 32 ];
         tdt_t key = { "foo", 3 }, value = { buf, 32 };
         if (td_get(&td, &key, &value, 0) == 0) {
-          fprintf(stderr, "Found value for 'foo' and it is: '%-.*s'\n", value.size, value.data);
+          fprintf(stderr, "Found value for 'foo': '%-.*s'\n", value.size, value.data);
         }
       }
       { // deleting
